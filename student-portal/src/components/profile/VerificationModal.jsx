@@ -16,7 +16,7 @@ export default function VerificationModal({ initial, onSave, onClose }) {
   const [photo, setPhoto] = useState(initial?.photo || "");
   const [cameraOn, setCameraOn] = useState(false);
   const [error, setError] = useState("");
-
+const [saving, setSaving] = useState(false); 
   const videoRef = useRef(null);
   const streamRef = useRef(null);
   const galleryRef = useRef(null);
